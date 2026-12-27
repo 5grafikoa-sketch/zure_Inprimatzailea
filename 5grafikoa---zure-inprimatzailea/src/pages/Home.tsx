@@ -10,13 +10,13 @@ import { categoryLabels, euro, products, startingPrice } from "../data/pricing";
 import { cn } from "../utils/cn";
 
 const STATS = [
-  { value: "+ de 25 ans", title: "D’expertise de la chaîne graphique", text: "Sous-traitant de l’Imprimerie Arizmendi à Garazi (2022–2023)", color: "text-brand-yellow" },
+  { value: "+ de 25 ans", title: "D’expertise de la chaîne graphique", text: "Sous-traitant de l’Imprimerie Arizmendi à Garazi (2022–2023)", color: "text-brand-olive" },
   { value: "2 devis", title: "Proposés systématiquement", text: "Classique vs Éco-responsable en toute transparence", color: "text-brand" },
-  { value: "24–48 h", title: "Délais atelier visés en 2027", text: "Tirages courts dès 10 exemplaires, sans surstock", color: "text-brand-olive" },
+  { value: "24–48 h", title: "Délais atelier visés en 2027", text: "Tirages courts dès 10 exemplaires, sans surstock", color: "text-brand-teal" },
   { value: "100 %", title: "Circuit court & humain", text: "Un interlocuteur unique, du café au produit fini", color: "text-brand-rust" },
 ];
 
-const CARD_TONES: Tone[] = ["yellow", "ghost", "olive", "olive", "blue", "rust"];
+const CARD_TONES: Tone[] = ["brand", "yellow", "olive", "teal", "blue", "rust"];
 
 export default function Home() {
   return (
@@ -102,7 +102,7 @@ export default function Home() {
               loading="lazy"
             />
             <figcaption className="mt-2 flex flex-wrap justify-between gap-2 px-1 text-[13px]">
-              <span>Éco-conception & presse numérique — vision d’ambiance</span>
+              <span>Éco-conception & presse numérique : vision d’ambiance</span>
               <span className="font-bold text-brand-rust">Ouverture janv. 2027</span>
             </figcaption>
           </figure>
@@ -214,7 +214,7 @@ export default function Home() {
         <article className="card mt-14 grid items-center gap-6 border-2 border-brand-yellow/60 p-6 md:p-8 lg:grid-cols-[1.25fr_1fr]">
           <div>
             <Pill>01 · Nouveau dès janvier 2027</Pill>
-            <h3 className="mt-2 text-2xl font-medium text-brand-yellow md:text-[28px]">Un Atelier d’impression numérique de proximité</h3>
+            <h3 className="mt-2 text-2xl font-medium text-brand md:text-[28px]">Un Atelier d’impression numérique de proximité</h3>
             <p className="font-display font-semibold">
               Imprimé juste à côté · <em lang="eu">Ondoan inprimatua</em>
             </p>
@@ -332,7 +332,7 @@ export default function Home() {
         <div className="grid items-stretch gap-5 lg:grid-cols-[1fr_1.3fr]">
           <div className="card flex flex-col justify-center p-6 text-center md:p-8">
             <img src={icons.prix} alt="" className="mx-auto h-[100px]" />
-            <p className="mt-2 font-display font-semibold text-brand-yellow">Notre signature · Le juste prix</p>
+            <p className="mt-2 font-display font-semibold text-brand-lime">Notre signature · Le juste prix</p>
             <h2 className="mt-1 text-[28px] font-medium">
               Un projet, toujours deux devis.
               <em lang="eu" className="block italic text-brand-olive">

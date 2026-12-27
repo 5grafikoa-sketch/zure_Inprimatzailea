@@ -101,7 +101,7 @@ export default function Atelier() {
           <div>
             <img src={photos.eko} alt="Eko, la mascotte éco-responsable de l’atelier" className="mx-auto w-[210px]" loading="lazy" />
             <div className="card mt-2 p-5 text-center">
-              <h3 className="text-xl font-medium text-brand">Atelier d’impression — LUTXI Mintegia</h3>
+              <h3 className="text-xl font-medium text-brand">Atelier d’impression à LUTXI Mintegia</h3>
               <address className="mt-2 not-italic">
                 {CONTACT.site}
                 <br />
@@ -141,7 +141,7 @@ export default function Atelier() {
           <article className="card p-6 text-[14.5px]">
             <h2 className="text-xl font-medium text-brand">Mentions légales</h2>
             <p className="mt-2">
-              <strong>Éditeur & propriétaire :</strong> 5grafikoa · SAS MAIATZEKO GRAFIKOA — SIRET : 482 080 918 00030. Responsable de
+              <strong>Éditeur & propriétaire :</strong> 5grafikoa · SAS MAIATZEKO GRAFIKOA, SIRET : 482 080 918 00030. Responsable de
               publication : Jérôme May (jerome.may@5grafikoa.com).
             </p>
             <p className="mt-2">
@@ -149,7 +149,7 @@ export default function Atelier() {
               de région Nouvelle-Aquitaine (art. L.6351-1 et suivants du Code du travail).
             </p>
             <p className="mt-2">
-              <strong>Hébergement recommandé :</strong> Infomaniak Network SA, Rue Eugène-Marziano 25, 1227 Genève (Suisse) — énergie
+              <strong>Hébergement recommandé :</strong> Infomaniak Network SA, Rue Eugène-Marziano 25, 1227 Genève (Suisse), énergie
               100 % renouvelable.
             </p>
           </article>

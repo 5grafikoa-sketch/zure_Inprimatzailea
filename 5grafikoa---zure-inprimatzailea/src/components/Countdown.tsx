@@ -16,9 +16,9 @@ export function Countdown({ boxClass = "bg-white" }: { boxClass?: string }) {
   }
 
   const units = [
-    { label: "Jours", value: Math.floor(diff / 86400000), color: "text-brand-yellow" },
-    { label: "Heures", value: Math.floor(diff / 3600000) % 24, color: "text-brand" },
-    { label: "Min", value: Math.floor(diff / 60000) % 60, color: "text-brand-olive" },
+    { label: "Jours", value: Math.floor(diff / 86400000), color: "text-brand" },
+    { label: "Heures", value: Math.floor(diff / 3600000) % 24, color: "text-brand-olive" },
+    { label: "Min", value: Math.floor(diff / 60000) % 60, color: "text-brand-teal" },
     { label: "Sec", value: Math.floor(diff / 1000) % 60, color: "text-brand-rust" },
   ];
 

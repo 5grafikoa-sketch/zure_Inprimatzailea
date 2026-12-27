@@ -2,15 +2,16 @@ import type { ReactNode } from "react";
 import { arrows } from "../assets";
 import { cn } from "../utils/cn";
 
-export type Tone = "brand" | "pale" | "yellow" | "olive" | "ghost" | "blue" | "rust" | "red";
+export type Tone = "brand" | "pale" | "yellow" | "olive" | "teal" | "ghost" | "blue" | "rust" | "red";
 
 const buttonTones: Record<Tone, string> = {
-  brand: "bg-brand text-white hover:bg-brand-pale hover:text-brand",
-  pale: "bg-brand-pale text-brand hover:bg-brand hover:text-white",
-  yellow: "border border-brand-yellow/50 bg-white text-brand-yellow hover:bg-brand-yellow hover:text-white",
+  brand: "bg-brand text-white hover:bg-brand-yellow hover:text-ink",
+  pale: "bg-brand-yellow text-ink hover:bg-brand hover:text-white",
+  yellow: "border border-brand-yellow bg-white text-brand-lime hover:bg-brand-yellow hover:text-ink",
   olive: "border border-brand-olive/50 bg-white text-brand-olive hover:bg-brand-olive hover:text-white",
+  teal: "border border-brand-teal/50 bg-white text-brand-teal hover:bg-brand-teal hover:text-white",
   ghost: "border border-brand/50 bg-white text-brand hover:bg-brand hover:text-white",
-  blue: "border border-brand-blue/40 bg-white text-brand-blue hover:bg-brand-blue hover:text-white",
+  blue: "border border-brand-blue/50 bg-white text-brand-blue hover:bg-brand-blue hover:text-white",
   rust: "border border-brand-rust/40 bg-white text-brand-rust hover:bg-brand-rust hover:text-white",
   red: "bg-brand-red text-white hover:bg-brand-rust",
 };
@@ -18,8 +19,9 @@ const buttonTones: Record<Tone, string> = {
 export const toneText: Record<Tone, string> = {
   brand: "text-brand",
   pale: "text-brand",
-  yellow: "text-brand-yellow",
+  yellow: "text-brand-lime",
   olive: "text-brand-olive",
+  teal: "text-brand-teal",
   ghost: "text-brand",
   blue: "text-brand-blue",
   rust: "text-brand-rust",

@@ -24,7 +24,7 @@ import iconBihar from "./assets/img/icon-bihar.svg";
 import iconEngagement from "./assets/img/icon-engagement.svg";
 import iconConseil from "./assets/img/icon-conseil.svg";
 import iconEco from "./assets/img/icon-eco.svg";
-import iconAncre from "./assets/img/icon-ancre.avif";
+import iconAncre from "./assets/img/icon-ancre.svg";
 import iconImpression from "./assets/img/icon-impression.svg";
 import iconPrix from "./assets/img/icon-prix.svg";
 

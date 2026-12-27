@@ -22,19 +22,21 @@
   --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
   --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
 
-  --color-brand: #4d6022;
-  --color-brand-olive: #849939;
-  --color-brand-yellow: #bab40b;
-  --color-brand-pale: #d6d5a5;
-  --color-brand-rust: #b14122;
-  --color-brand-orange: #d86541;
+  --color-brand: #006644;
+  --color-brand-olive: #55980e;
+  --color-brand-teal: #00a566;
+  --color-brand-yellow: #b9d800;
+  --color-brand-lime: #7c8f00;
+  --color-brand-pale: #e8f4b6;
+  --color-brand-rust: #e5007e;
+  --color-brand-orange: #e5007e;
   --color-brand-beige: #e5e2d6;
   --color-brand-bg: #efeeec;
   --color-brand-line: #ccc9be;
-  --color-brand-blue: #0866ff;
+  --color-brand-blue: #009fe3;
   --color-brand-green: #009839;
   --color-brand-red: #cc2d31;
-  --color-ink: #242526;
+  --color-ink: #323230;
   --color-title: #383838;
 }
 
@@ -56,8 +58,8 @@
     line-height: 1.22;
   }
   ::selection {
-    background: var(--color-brand-rust);
-    color: var(--color-brand-yellow);
+    background: var(--color-brand-yellow);
+    color: var(--color-ink);
   }
   button {
     cursor: pointer;

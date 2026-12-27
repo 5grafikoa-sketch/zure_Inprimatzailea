@@ -7,7 +7,7 @@ import { categoryLabels, euro, products, startingPrice, type Product } from "../
 import { cn } from "../utils/cn";
 
 const FILTERS = [{ id: "tous", label: "Tous les supports" }, ...Object.entries(categoryLabels).map(([id, label]) => ({ id, label }))];
-const TONES: Tone[] = ["yellow", "ghost", "olive", "olive", "blue", "rust"];
+const TONES: Tone[] = ["brand", "yellow", "olive", "teal", "blue", "rust"];
 
 const INFOS = [
   { label: "Papiers", title: "Certifiés PEFC™ & 100 % recyclés", text: "Fibres issues de forêts gérées durablement (PEFC™) ou de gisements recyclés, sélectionnées avec notre fournisseur papetier Antalis.", color: "text-brand-yellow" },

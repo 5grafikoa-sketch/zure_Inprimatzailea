@@ -11,7 +11,7 @@ export function PressReview() {
           <div className="flex items-start gap-3">
             <span className="mt-3 h-[2px] w-7 bg-brand-yellow" aria-hidden="true" />
             <div>
-              <p className="font-display font-semibold text-brand-yellow">Revue de presse</p>
+              <p className="font-display font-semibold text-brand-lime">Revue de presse</p>
               <h2 id="presse" className="text-2xl font-medium">
                 On parle de nous !
               </h2>

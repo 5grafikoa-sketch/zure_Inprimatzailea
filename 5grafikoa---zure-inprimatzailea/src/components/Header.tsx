@@ -30,7 +30,7 @@ export function Header({ path }: { path: string }) {
     cn(
       "relative whitespace-nowrap py-1.5 text-[14.5px] font-medium text-ink transition-colors hover:text-title",
       "after:absolute after:inset-x-0 after:bottom-0 after:h-[2px] after:transition-colors",
-      active ? "after:bg-brand-pale" : "after:bg-transparent hover:after:bg-brand",
+      active ? "after:bg-brand-rust" : "after:bg-transparent hover:after:bg-brand",
     );
   const inServices = SERVICES_MENU.some((s) => s.to === path && s.to !== "/cap-2027");
 
@@ -51,7 +51,7 @@ export function Header({ path }: { path: string }) {
           {!shrunk && (
             <img
               src={logos.full}
-              alt="5grafikoa – L’Atelier d’éco-conception graphique"
+              alt="5grafikoa, Irarkola eta ekodiseinu grafikoa · Atelier d’impression et d’éco-conception graphique"
               className="hidden w-[340px] min-[1400px]:block min-[1500px]:w-[420px] min-[1600px]:w-[470px]"
             />
           )}

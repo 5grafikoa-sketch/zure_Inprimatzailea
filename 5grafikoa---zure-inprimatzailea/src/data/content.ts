@@ -47,7 +47,7 @@ export const SERVICES: Service[] = [
       "Fichiers sources vectoriels multi-usages",
       "Déclinaison papeterie & réseaux sociaux",
     ],
-    tone: "yellow",
+    tone: "brand",
     arrow: "yellowDL",
   },
   {
@@ -66,7 +66,7 @@ export const SERVICES: Service[] = [
       "Supports électoraux conformes (mentions, formats)",
       "Passation directe vers notre presse numérique dès 2027",
     ],
-    tone: "ghost",
+    tone: "yellow",
     arrow: "sageDL",
   },
   {
@@ -104,7 +104,7 @@ export const SERVICES: Service[] = [
       "Hébergement vert recommandé (Infomaniak)",
       "Formation prise en main 2 jours + 1 mois de suivi inclus",
     ],
-    tone: "olive",
+    tone: "teal",
     arrow: "sageDL",
   },
   {
@@ -293,7 +293,7 @@ export const FAQ = [
 ];
 
 export const EQUIPMENT = [
-  { title: "Presse numérique SRA3", spec: "Jusqu’à 320×450 mm · 400 g/m²", text: "Haute précision colorimétrique, recto-verso calé, compatible papiers texturés, recyclés et bannières courtes.", tone: "text-brand-yellow" },
+  { title: "Presse numérique SRA3", spec: "Jusqu’à 320×450 mm · 400 g/m²", text: "Haute précision colorimétrique, recto-verso calé, compatible papiers texturés, recyclés et bannières courtes.", tone: "text-brand-lime" },
   { title: "Coupe & façonnage", spec: "Massicot, rainage, pliage, agrafage", text: "Finition interne pour cartes, dépliants sans craquelure, menus et brochures piquées à cheval.", tone: "text-brand" },
   { title: "Matériauthèque locale", spec: "PEFC™ · 100 % recyclé", text: "Un stock permanent de papiers responsables soigneusement choisis pour allier tenue, rendu et impact réduit.", tone: "text-brand-olive" },
   { title: "Espace accueil & BAT", spec: "Sur place, sur rendez-vous", text: "Une table en bois, un bon café, les échantillons en main et la possibilité de valider votre première feuille en direct.", tone: "text-brand-rust" },
@@ -301,7 +301,7 @@ export const EQUIPMENT = [
 
 export const COMPARE = [
   ["Délais moyens petits formats", "4 à 7 jours ouvrés (avec transport)", "24 à 48 h directement à l’atelier"],
-  ["Quantité minimale", "Souvent 100 à 250 ex. pour amortir le port", "Dès 10 exemplaires — zéro surstock"],
+  ["Quantité minimale", "Souvent 100 à 250 ex. pour amortir le port", "Dès 10 exemplaires, zéro surstock"],
   ["Bon à tirer (BAT)", "PDF écran uniquement (BAT papier payant)", "Épreuve papier réelle validable sur place"],
   ["Choix des papiers", "Sélection catalogue standard", "Matériauthèque tactile (Munken, Cyclus, coton, kraft)"],
   ["Empreinte transport", "Livraison régionale ou nationale", "100 % circuit court · tout le département (64)"],
@@ -321,5 +321,5 @@ export const TIMELINE = [
   { image: "y2013", date: "2013 • Donamartiri", title: "Naissance de 5grafikoa", text: "Création de l’atelier indépendant 5grafikoa à Saint-Martin-d’Arberoue (Donamartiri en basque, pays d’Arberoa), avec une conviction forte : proposer une alternative artisanale, locale et responsable à la communication de masse." },
   { image: "eco", date: "2021 → 2026 • Ezterenzubi", title: "L’atelier d’éco-conception", text: "Cinq années à la Maison Idiartenia à Estérençuby (Ezterenzubi), notre atelier jusqu’en 2026. Engagement auprès de WeAct4Earth, création de sites WordPress sobres, double devis systématique et activité de formateur (NDA)." },
   { image: "exp", date: "2022 – 2023 • Garazi", title: "Sous-traitance pour l’Imprimerie Arizmendi", text: "Expérience concrète au plus près des presses de l’Imprimerie Arizmendi à Saint-Jean-Pied-de-Port : CMJN, amalgames, façonnage, bords perdus et contraintes réelles du papier. L’imprimerie est ensuite rachetée et transférée à Cambo-les-Bains, laissant un grand vide dans le bassin de Garazi-Baigorri." },
-  { image: "garazi", date: "Janvier 2027 • Donazaharre", title: "Atelier d’impression à LUTXI Mintegia", text: "D’où l’ouverture de notre atelier d’impression : INDAR Garapena · LUTXI Mintegia, Lutxiborda bidea 117, 64220 Saint-Jean-le-Vieux — Donazaharre en basque, au pays de Cize (Garazi). Presse numérique couleur et façonnage sur place pour un circuit court intégral." },
+  { image: "garazi", date: "Janvier 2027 • Donazaharre", title: "Atelier d’impression à LUTXI Mintegia", text: "D’où l’ouverture de notre atelier d’impression : INDAR Garapena · LUTXI Mintegia, Lutxiborda bidea 117, 64220 Saint-Jean-le-Vieux, Donazaharre en basque, au pays de Cize (Garazi). Presse numérique couleur et façonnage sur place pour un circuit court intégral." },
 ] as const;

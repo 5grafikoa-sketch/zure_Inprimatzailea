@@ -51,11 +51,11 @@ export default function Creation() {
         <div className="card flex flex-col items-center gap-4 p-6 text-center md:flex-row md:text-left">
           <img src={icons.engagement} alt="" className="h-[100px]" />
           <div className="flex-1">
-            <p className="font-display font-semibold text-brand-yellow">Synergie 2027</p>
+            <p className="font-display font-semibold text-brand-lime">Synergie 2027</p>
             <h2 className="text-2xl font-medium">Création + Impression : zéro friction.</h2>
             <p className="mt-1">
               Lancer une activité ou refondre votre image ? Nous concevons votre logo, vos cartes, vos étiquettes et votre site web,
-              puis nous imprimons directement vos supports à l’atelier — dans une totale cohérence colorimétrique.
+              puis nous imprimons directement vos supports à l’atelier, dans une totale cohérence colorimétrique.
             </p>
           </div>
           <a href="#/devis?onglet=rdv" className={btn("brand", "shrink-0")}>

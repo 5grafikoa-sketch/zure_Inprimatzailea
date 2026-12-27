@@ -23,7 +23,7 @@ export function Footer() {
               <span className="text-[13px] font-medium text-brand-olive">Presse numérique à l’atelier dès janvier 2027</span>
             </p>
             <h3 className="mt-5 text-xl">
-              Contact • <em className="text-brand-yellow">Harremana</em> :
+              Contact • <em className="text-brand-olive">Harremana</em> :
             </h3>
             <p className="mt-2">
               Mobile / <em>Mugikorra : </em>
