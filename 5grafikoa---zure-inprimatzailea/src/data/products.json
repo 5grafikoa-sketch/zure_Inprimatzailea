@@ -1,0 +1,640 @@
+[
+ {
+  "id": 1,
+  "slug": "cartes-de-visite",
+  "name": "Cartes de visite",
+  "category": "petit-format",
+  "tagline": "La première impression qui reste en main",
+  "description": "Imprimées sur papiers rigides 300 à 400 g/m² avec coupe millimétrée. Idéal en petites séries nominatives ou multi-modèles sur notre presse numérique dès janvier 2027.",
+  "imageUrl": "/images/cat-cartes.jpg",
+  "inHouse2027": true,
+  "availableNow": true,
+  "leadTimeNow": "4–5 jours ouvrés",
+  "leadTime2027": "24 h à l’atelier",
+  "supportsDoubleSided": true,
+  "baseSetupPriceCents": 1800,
+  "unitPriceCents": 14,
+  "ecoMultiplier": 1.07,
+  "minQuantity": 100,
+  "quantityTiers": [
+   50,
+   100,
+   250,
+   500,
+   1000
+  ],
+  "formats": [
+   "85×55 mm (Standard)",
+   "90×50 mm",
+   "85×85 mm (Carré)",
+   "170×55 mm (Pliée)"
+  ],
+  "papersClassic": [
+   {
+    "label": "Couché demi-mat 350 g/m²",
+    "grammage": "350 g",
+    "multiplier": 1
+   },
+   {
+    "label": "Couché mat supérieur 400 g/m²",
+    "grammage": "400 g",
+    "multiplier": 1.12
+   }
+  ],
+  "papersEco": [
+   {
+    "badge": "PEFC™",
+    "label": "Munken Lynx Non-couché 300 g/m²",
+    "grammage": "300 g",
+    "multiplier": 1.08
+   },
+   {
+    "badge": "100 % recyclé",
+    "label": "Cyclus Print 100 % Recyclé 350 g/m²",
+    "grammage": "350 g",
+    "multiplier": 1.06
+   },
+   {
+    "badge": "Artisanal",
+    "label": "Coton Texturé Vergé 300 g/m²",
+    "grammage": "300 g",
+    "multiplier": 1.24
+   }
+  ],
+  "finishes": [
+   {
+    "label": "Aucune (brut naturel)",
+    "priceCents": 0,
+    "ecoFriendly": true
+   },
+   {
+    "label": "Coins arrondis",
+    "priceCents": 900,
+    "ecoFriendly": true,
+    "perThousandCents": 400
+   },
+   {
+    "label": "Pelliculage mat",
+    "priceCents": 1200,
+    "ecoFriendly": false,
+    "perThousandCents": 800
+   },
+   {
+    "label": "Pelliculage soft-touch",
+    "priceCents": 1800,
+    "ecoFriendly": false,
+    "perThousandCents": 1200
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "slug": "flyers-et-tracts",
+  "name": "Flyers & Tracts",
+  "category": "petit-format",
+  "tagline": "Événements, marchés, commerces et associations",
+  "description": "Vos supports de diffusion locaux imprimés avec justesse : couleur vibrante, zéro surstock grâce aux tirages courts à la demande et papier certifié issu de forêts gérées durablement.",
+  "imageUrl": "/images/cat-flyers.jpg",
+  "inHouse2027": true,
+  "availableNow": true,
+  "leadTimeNow": "4–6 jours ouvrés",
+  "leadTime2027": "24–48 h à l’atelier",
+  "supportsDoubleSided": true,
+  "baseSetupPriceCents": 2000,
+  "unitPriceCents": 22,
+  "ecoMultiplier": 1.06,
+  "minQuantity": 100,
+  "quantityTiers": [
+   100,
+   250,
+   500,
+   1000,
+   2500
+  ],
+  "formats": [
+   "A6 (105×148 mm)",
+   "A5 (148×210 mm)",
+   "DL (100×210 mm)",
+   "A4 (210×297 mm)"
+  ],
+  "papersClassic": [
+   {
+    "label": "Couché brillant/satiné 135 g/m²",
+    "grammage": "135 g",
+    "multiplier": 1
+   },
+   {
+    "label": "Couché demi-mat 170 g/m²",
+    "grammage": "170 g",
+    "multiplier": 1.09
+   },
+   {
+    "label": "Couché rigide 250 g/m²",
+    "grammage": "250 g",
+    "multiplier": 1.2
+   }
+  ],
+  "papersEco": [
+   {
+    "badge": "100 % recyclé",
+    "label": "Cyclus 100 % Recyclé 130 g/m²",
+    "grammage": "130 g",
+    "multiplier": 1.04
+   },
+   {
+    "badge": "Écolabel UE",
+    "label": "Nautilus Offset Recyclé 160 g/m²",
+    "grammage": "160 g",
+    "multiplier": 1.09
+   },
+   {
+    "badge": "PEFC™",
+    "label": "Munken Polar Rough 170 g/m²",
+    "grammage": "170 g",
+    "multiplier": 1.18
+   }
+  ],
+  "finishes": [
+   {
+    "label": "Coupe droite (naturel)",
+    "priceCents": 0,
+    "ecoFriendly": true
+   },
+   {
+    "label": "Perforation détachable (bon)",
+    "priceCents": 1100,
+    "ecoFriendly": true,
+    "perThousandCents": 600
+   },
+   {
+    "label": "Pelliculage mat recto",
+    "priceCents": 1600,
+    "ecoFriendly": false,
+    "perThousandCents": 1400
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "slug": "affiches",
+  "name": "Affiches & Posters",
+  "category": "grand-format",
+  "tagline": "Vitrines, concerts, fêtes locales et expositions",
+  "description": "Du SRA3 en express jusqu'aux affiches A2 et A1 pour capter le regard dans la rue comme en galerie. Rendu fidèle des aplats et des noirs profonds.",
+  "imageUrl": "/images/cat-affiches.jpg",
+  "inHouse2027": true,
+  "availableNow": true,
+  "leadTimeNow": "5 jours ouvrés",
+  "leadTime2027": "24–48 h (A4/A3/SRA3)",
+  "supportsDoubleSided": false,
+  "baseSetupPriceCents": 2200,
+  "unitPriceCents": 165,
+  "ecoMultiplier": 1.08,
+  "minQuantity": 10,
+  "quantityTiers": [
+   10,
+   25,
+   50,
+   100,
+   250
+  ],
+  "formats": [
+   "A3 (297×420 mm)",
+   "SRA3 (320×450 mm)",
+   "A2 (420×594 mm)",
+   "A1 (594×841 mm)"
+  ],
+  "papersClassic": [
+   {
+    "label": "Couché satiné 135 g/m²",
+    "grammage": "135 g",
+    "multiplier": 1
+   },
+   {
+    "label": "Couché demi-mat 170 g/m²",
+    "grammage": "170 g",
+    "multiplier": 1.1
+   },
+   {
+    "label": "Dos bleu affichage extérieur 120 g/m²",
+    "grammage": "120 g",
+    "multiplier": 1.06
+   }
+  ],
+  "papersEco": [
+   {
+    "badge": "100 % recyclé",
+    "label": "Recyclé satiné 140 g/m²",
+    "grammage": "140 g",
+    "multiplier": 1.06
+   },
+   {
+    "badge": "PEFC™",
+    "label": "Munken Pure naturel 170 g/m²",
+    "grammage": "170 g",
+    "multiplier": 1.16
+   },
+   {
+    "badge": "Fine Art",
+    "label": "Papier d’art coton mat 240 g/m²",
+    "grammage": "240 g",
+    "multiplier": 1.38
+   }
+  ],
+  "finishes": [
+   {
+    "label": "Aucune (livré à plat ou roulé)",
+    "priceCents": 0,
+    "ecoFriendly": true
+   },
+   {
+    "label": "Encapsulation / plastification fine",
+    "priceCents": 2400,
+    "ecoFriendly": false,
+    "perThousandCents": 8000
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "slug": "brochures-et-livrets",
+  "name": "Brochures & Livrets",
+  "category": "edition",
+  "tagline": "Catalogues, bulletins municipaux et programmes",
+  "description": "Façonnage soigné à cheval (2 points métal) ou dos carré collé. Possibilité de panacher la couverture rigide texturée et l'intérieur recyclé pour une main éditoriale exemplaire.",
+  "imageUrl": "/images/cat-edition.jpg",
+  "inHouse2027": true,
+  "availableNow": true,
+  "leadTimeNow": "6–8 jours ouvrés",
+  "leadTime2027": "3–4 jours à l’atelier",
+  "supportsDoubleSided": true,
+  "baseSetupPriceCents": 4500,
+  "unitPriceCents": 195,
+  "ecoMultiplier": 1.07,
+  "minQuantity": 25,
+  "quantityTiers": [
+   25,
+   50,
+   100,
+   250,
+   500
+  ],
+  "formats": [
+   "A5 · 8 pages",
+   "A5 · 16 pages",
+   "A4 · 8 pages",
+   "A4 · 16 pages",
+   "A4 · 24 pages"
+  ],
+  "papersClassic": [
+   {
+    "label": "Int. 135 g + Couv. 250 g couché satiné",
+    "grammage": "135/250 g",
+    "multiplier": 1
+   },
+   {
+    "label": "Int. 150 g + Couv. 300 g demi-mat",
+    "grammage": "150/300 g",
+    "multiplier": 1.12
+   }
+  ],
+  "papersEco": [
+   {
+    "badge": "100 % recyclé",
+    "label": "Int. Cyclus 115 g + Couv. 250 g recyclé",
+    "grammage": "115/250 g",
+    "multiplier": 1.06
+   },
+   {
+    "badge": "PEFC™",
+    "label": "Int. Munken 120 g + Couv. 300 g PEFC™",
+    "grammage": "120/300 g",
+    "multiplier": 1.16
+   }
+  ],
+  "finishes": [
+   {
+    "label": "2 points métal (piqûre à cheval)",
+    "priceCents": 0,
+    "ecoFriendly": true
+   },
+   {
+    "label": "Couverture rainée + agrafes boucle",
+    "priceCents": 1900,
+    "ecoFriendly": true,
+    "perThousandCents": 1200
+   },
+   {
+    "label": "Pelliculage mat sur couverture",
+    "priceCents": 2600,
+    "ecoFriendly": false,
+    "perThousandCents": 2200
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "slug": "depliants-et-menus",
+  "name": "Dépliants & Menus",
+  "category": "edition",
+  "tagline": "Plaquette commerciale, carte de restaurant, gîte",
+  "description": "Rainage net anti-craquelure même sur forts grammages et aplats sombres. Parfait pour les restaurants, chambres d'hôtes, offices de tourisme et artisans locaux.",
+  "imageUrl": "/images/cat-flyers.jpg",
+  "inHouse2027": true,
+  "availableNow": true,
+  "leadTimeNow": "5 jours ouvrés",
+  "leadTime2027": "48 h à l’atelier",
+  "supportsDoubleSided": true,
+  "baseSetupPriceCents": 2800,
+  "unitPriceCents": 68,
+  "ecoMultiplier": 1.07,
+  "minQuantity": 50,
+  "quantityTiers": [
+   50,
+   100,
+   250,
+   500,
+   1000
+  ],
+  "formats": [
+   "A4 ouvert → A5 (2 volets)",
+   "A3 ouvert → A4 (2 volets)",
+   "A4 ouvert → DL (3 volets roulé)",
+   "A4 ouvert → DL (3 volets accordéon)"
+  ],
+  "papersClassic": [
+   {
+    "label": "Couché demi-mat 170 g/m²",
+    "grammage": "170 g",
+    "multiplier": 1
+   },
+   {
+    "label": "Couché rigide 300 g/m² rainé",
+    "grammage": "300 g",
+    "multiplier": 1.18
+   }
+  ],
+  "papersEco": [
+   {
+    "badge": "100 % recyclé",
+    "label": "Recyclé satiné 170 g/m²",
+    "grammage": "170 g",
+    "multiplier": 1.06
+   },
+   {
+    "badge": "PEFC™",
+    "label": "Munken Lynx 300 g/m² rainé",
+    "grammage": "300 g",
+    "multiplier": 1.2
+   },
+   {
+    "badge": "Naturel",
+    "label": "Kraft naturel brun 280 g/m²",
+    "grammage": "280 g",
+    "multiplier": 1.14
+   }
+  ],
+  "finishes": [
+   {
+    "label": "Rainage & pliage livré plié",
+    "priceCents": 1200,
+    "ecoFriendly": true,
+    "perThousandCents": 900
+   },
+   {
+    "label": "Pelliculage mat lavable (menus)",
+    "priceCents": 2200,
+    "ecoFriendly": false,
+    "perThousandCents": 1800
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "slug": "etiquettes-et-autocollants",
+  "name": "Étiquettes & Stickers",
+  "category": "packaging",
+  "tagline": "Producteurs fermiers, fromage, miel, boissons",
+  "description": "Étiquettes en planches ou à l'unité, découpe droite ou mi-chair sur-mesure. Papiers résistants à l'humidité pour valoriser vos productions fermières et artisanales.",
+  "imageUrl": "/images/cat-packaging.jpg",
+  "inHouse2027": true,
+  "availableNow": true,
+  "leadTimeNow": "5–7 jours ouvrés",
+  "leadTime2027": "48–72 h à l’atelier",
+  "supportsDoubleSided": false,
+  "baseSetupPriceCents": 2400,
+  "unitPriceCents": 24,
+  "ecoMultiplier": 1.09,
+  "minQuantity": 100,
+  "quantityTiers": [
+   100,
+   250,
+   500,
+   1000,
+   2500
+  ],
+  "formats": [
+   "50×50 mm (Rond ou carré)",
+   "75×45 mm (Pot / bocal)",
+   "90×120 mm (Bouteille)",
+   "Format sur-mesure (à préciser)"
+  ],
+  "papersClassic": [
+   {
+    "label": "Adhésif couché permanent 90 g/m²",
+    "grammage": "90 g",
+    "multiplier": 1
+   },
+   {
+    "label": "Vinyle blanc résistant eau",
+    "grammage": "100 µ",
+    "multiplier": 1.24
+   }
+  ],
+  "papersEco": [
+   {
+    "badge": "100 % recyclé",
+    "label": "Papier adhésif recyclé sans chlore",
+    "grammage": "90 g",
+    "multiplier": 1.08
+   },
+   {
+    "badge": "PEFC™",
+    "label": "Adhésif vergé texturé (vins/miel)",
+    "grammage": "95 g",
+    "multiplier": 1.22
+   },
+   {
+    "badge": "Biosourcé",
+    "label": "Adhésif kraft naturel brun",
+    "grammage": "90 g",
+    "multiplier": 1.12
+   }
+  ],
+  "finishes": [
+   {
+    "label": "Découpe droite en planches",
+    "priceCents": 0,
+    "ecoFriendly": true
+   },
+   {
+    "label": "Découpe mi-chair à la forme",
+    "priceCents": 1500,
+    "ecoFriendly": true,
+    "perThousandCents": 800
+   },
+   {
+    "label": "Vernis protection humidité",
+    "priceCents": 1400,
+    "ecoFriendly": true,
+    "perThousandCents": 900
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "slug": "papeterie-correspondance",
+  "name": "Papeterie & Carnets",
+  "category": "petit-format",
+  "tagline": "Têtes de lettre, cartes de vœux, cartons d’invitation",
+  "description": "Une papeterie cohérente et tactile pour vos courriers, remerciements, faire-part ou dossiers de présentation. Compatibles ré-impression laser et écriture manuscrite.",
+  "imageUrl": "/images/atelier-papier.jpg",
+  "inHouse2027": true,
+  "availableNow": true,
+  "leadTimeNow": "4–6 jours ouvrés",
+  "leadTime2027": "24–48 h à l’atelier",
+  "supportsDoubleSided": true,
+  "baseSetupPriceCents": 2000,
+  "unitPriceCents": 38,
+  "ecoMultiplier": 1.05,
+  "minQuantity": 50,
+  "quantityTiers": [
+   50,
+   100,
+   250,
+   500,
+   1000
+  ],
+  "formats": [
+   "A4 Tête de lettre",
+   "A5 Carte de correspondance",
+   "DL (210×100 mm)",
+   "150×150 mm (Carte double)"
+  ],
+  "papersClassic": [
+   {
+    "label": "Offset blanc laser 90 g/m²",
+    "grammage": "90 g",
+    "multiplier": 0.9
+   },
+   {
+    "label": "Brillant/Brut rigide 300 g/m²",
+    "grammage": "300 g",
+    "multiplier": 1.12
+   }
+  ],
+  "papersEco": [
+   {
+    "badge": "100 % recyclé",
+    "label": "Cyclus Offset recyclé 100 g/m²",
+    "grammage": "100 g",
+    "multiplier": 0.96
+   },
+   {
+    "badge": "PEFC™",
+    "label": "Munken Pure crème 300 g/m²",
+    "grammage": "300 g",
+    "multiplier": 1.18
+   }
+  ],
+  "finishes": [
+   {
+    "label": "Aucune (brut écriture)",
+    "priceCents": 0,
+    "ecoFriendly": true
+   },
+   {
+    "label": "Rainage + enveloppes kraft assorties",
+    "priceCents": 2200,
+    "ecoFriendly": true,
+    "perThousandCents": 3500
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "slug": "signaletique-et-plv",
+  "name": "Signalétique & PLV",
+  "category": "signaletique",
+  "tagline": "Panneaux, kakémonos, bâches et enseignes locales",
+  "description": "Réalisés avec nos partenaires imprimeurs locaux certifiés du Pays Basque, avec création graphique et préparation de fichiers maîtrisées de A à Z par l'atelier.",
+  "imageUrl": "/images/cat-affiches.jpg",
+  "inHouse2027": false,
+  "availableNow": true,
+  "leadTimeNow": "6–10 jours ouvrés",
+  "leadTime2027": "5–8 jours (partenaire local)",
+  "supportsDoubleSided": false,
+  "baseSetupPriceCents": 3800,
+  "unitPriceCents": 2800,
+  "ecoMultiplier": 1.11,
+  "minQuantity": 1,
+  "quantityTiers": [
+   1,
+   2,
+   5,
+   10,
+   20
+  ],
+  "formats": [
+   "Panneau 60×40 cm",
+   "Panneau 80×60 cm",
+   "Kakémono Roll-up 85×200 cm",
+   "Banderole 200×80 cm"
+  ],
+  "papersClassic": [
+   {
+    "label": "PVC expansé 5 mm (Forex)",
+    "grammage": "5 mm",
+    "multiplier": 1
+   },
+   {
+    "label": "Alu Dibond 3 mm",
+    "grammage": "3 mm",
+    "multiplier": 1.38
+   }
+  ],
+  "papersEco": [
+   {
+    "badge": "Recyclable",
+    "label": "Carton alvéolaire nid d’abeille 10 mm",
+    "grammage": "10 mm",
+    "multiplier": 1.05
+   },
+   {
+    "badge": "Sans PVC",
+    "label": "Polypropylène alvéolaire sans PVC",
+    "grammage": "3,5 mm",
+    "multiplier": 0.94
+   },
+   {
+    "badge": "PEFC™",
+    "label": "Bois contreplaqué peuplier PEFC™ 8 mm",
+    "grammage": "8 mm",
+    "multiplier": 1.48
+   }
+  ],
+  "finishes": [
+   {
+    "label": "Coupe au format",
+    "priceCents": 0,
+    "ecoFriendly": true
+   },
+   {
+    "label": "4 œillets / perçages de fixation",
+    "priceCents": 1200,
+    "ecoFriendly": true,
+    "perThousandCents": 0
+   }
+  ]
+ }
+]

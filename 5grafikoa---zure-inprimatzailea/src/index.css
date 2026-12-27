@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+/* Polices identiques au site 5grafikoa.com (auto-hébergées, aucun appel tiers) */
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("./assets/fonts/bricolage.woff2") format("woff2");
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("./assets/fonts/dmsans.woff2") format("woff2");
+  font-weight: 100 1000;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Palette du thème actuel */
+@theme {
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+
+  --color-brand: #4d6022;
+  --color-brand-olive: #849939;
+  --color-brand-yellow: #bab40b;
+  --color-brand-pale: #d6d5a5;
+  --color-brand-rust: #b14122;
+  --color-brand-orange: #d86541;
+  --color-brand-beige: #e5e2d6;
+  --color-brand-bg: #efeeec;
+  --color-brand-line: #ccc9be;
+  --color-brand-blue: #0866ff;
+  --color-brand-green: #009839;
+  --color-brand-red: #cc2d31;
+  --color-ink: #242526;
+  --color-title: #383838;
+}
+
+@layer base {
+  body {
+    background: var(--color-brand-bg);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    line-height: 1.45;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  h5 {
+    font-family: var(--font-display);
+    color: var(--color-title);
+    line-height: 1.22;
+  }
+  ::selection {
+    background: var(--color-brand-rust);
+    color: var(--color-brand-yellow);
+  }
+  button {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-brand-yellow);
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .container-site {
+    width: 90%;
+    max-width: 1400px;
+    margin-inline: auto;
+  }
+  .card {
+    background: #fff;
+    border-radius: 18px;
+  }
+  .field {
+    width: 100%;
+    background: #fff;
+    border: 1px solid var(--color-brand-line);
+    border-radius: 10px;
+    padding: 0.6rem 0.85rem;
+    font-size: 15px;
+    color: var(--color-ink);
+    transition: border-color 0.2s;
+  }
+  .field:focus {
+    border-color: var(--color-brand);
+  }
+  .label {
+    display: block;
+    font-family: var(--font-display);
+    font-size: 13.5px;
+    font-weight: 500;
+    color: var(--color-title);
+    margin-bottom: 0.3rem;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .page-enter {
+    animation: page-in 0.35s ease both;
+  }
+  @keyframes page-in {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+}
