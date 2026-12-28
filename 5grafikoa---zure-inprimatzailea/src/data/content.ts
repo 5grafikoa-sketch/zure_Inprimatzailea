@@ -257,10 +257,10 @@ export const PAPERS = [
 ];
 
 export const PREPRESS = [
-  { badge: "CMJN", title: "CMJN", text: "Convertissez vos couleurs RVB en CMJN (profil FOGRA39/PSO Coated v3) pour un rendu fidèle à l’impression." },
+  { badge: "CMJN", title: "CMJN", text: "Convertissez vos couleurs RVB en CMJN (profil ISO Coated v2 300% (ECI) ou Coated FOGRA39) pour un rendu fidèle à l’impression." },
   { badge: "3 MM", title: "Fonds perdus 3 mm", text: "Ajoutez 3 mm de débord de chaque côté et prolongez les images et fonds jusqu’au bord pour éviter tout filet blanc après massicotage." },
-  { badge: "300 DPI", title: "Résolution 300 dpi", text: "Vos images doivent atteindre 300 pixels par pouce à la taille d’impression ; le texte et les logos restent en vectoriel (PDF, AI, SVG)." },
-  { badge: "5 MM", title: "Traits de coupe", text: "Activez les traits de coupe et les repères de pli ; laissez une marge de sécurité de 5 mm pour les textes et visages importants." },
+  { badge: "300 DPI", title: "Résolution 300 dpi", text: "Vos images doivent atteindre 300 pixels par pouce à la taille d’impression ; le texte et les logos restent en vectoriel (PDF, AI, EPS, SVG)." },
+  { badge: "5 MM", title: "Marge de sécurité", text: "laissez une marge de sécurité de 5 mm pour les textes et visages importants ; Ne pas activez les traits de coupe et les repères de pli." },
   { badge: "PDF/X", title: "Polices incorporées", text: "Incorporez ou vectorisez toutes les polices et fournissez si possible le fichier source avec les liens images." },
   { badge: "OFFERT", title: "Contrôle PAO offert", text: "L’Atelier vérifie gratuitement chaque fichier avant impression : colorimétrie, fonds perdus, résolution et faisabilité." },
 ];
@@ -276,7 +276,7 @@ export const FAQ = [
   },
   {
     q: "Où se situera précisément le nouvel atelier d’impression ?",
-    a: "À LUTXI Mintegia (INDAR Garapena), Lutxiborda bidea 117, 64220 Saint-Jean-le-Vieux (Donazaharre), en Basse-Navarre : une adresse simple d’accès, au cœur d’un écosystème d’entreprises, pour les artisans, commerçants, associations et collectivités de la Basse-Navarre et de tout le département des Pyrénées-Atlantiques.",
+    a: "À la Pépinière LUTXI Mintegia (INDAR Developpement), Lutxiborda bidea 117, 64220 Saint-Jean-le-Vieux (Donazaharre), en Basse-Navarre : une adresse simple d’accès, au cœur d’un écosystème d’entreprises, pour les artisans, commerçants, associations et collectivités de la Basse-Navarre et de tout le département des Pyrénées-Atlantiques.",
   },
   {
     q: "L’activité de graphisme, de site web et de formation continue-t-elle ?",
@@ -293,7 +293,7 @@ export const FAQ = [
 ];
 
 export const EQUIPMENT = [
-  { title: "Presse numérique SRA3", spec: "Jusqu’à 320×450 mm · 400 g/m²", text: "Haute précision colorimétrique, recto-verso calé, compatible papiers texturés, recyclés et bannières courtes.", tone: "text-brand-lime" },
+  { title: "Presse numérique Canon SRA3", spec: "Jusqu’à 320×450 mm · 400 g/m²", text: "Haute précision colorimétrique, recto-verso calé, compatible papiers texturés, recyclés et bannières courtes.", tone: "text-brand-lime" },
   { title: "Coupe & façonnage", spec: "Massicot, rainage, pliage, agrafage", text: "Finition interne pour cartes, dépliants sans craquelure, menus et brochures piquées à cheval.", tone: "text-brand" },
   { title: "Matériauthèque locale", spec: "PEFC™ · 100 % recyclé", text: "Un stock permanent de papiers responsables soigneusement choisis pour allier tenue, rendu et impact réduit.", tone: "text-brand-olive" },
   { title: "Espace accueil & BAT", spec: "Sur place, sur rendez-vous", text: "Une table en bois, un bon café, les échantillons en main et la possibilité de valider votre première feuille en direct.", tone: "text-brand-rust" },
