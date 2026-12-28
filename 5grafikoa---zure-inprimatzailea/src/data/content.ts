@@ -268,7 +268,7 @@ export const PREPRESS = [
 export const FAQ = [
   {
     q: "Pourquoi ouvrir un atelier d’impression à Donazaharre ?",
-    a: "Après le rachat de l’Imprimerie Arizmendi et son transfert à Cambo-les-Bains, le bassin de Garazi-Baigorri s’est retrouvé sans imprimeur de proximité. Nous connaissions déjà leurs presses pour y avoir été sous-traitants en 2022–2023 : ouvrir notre atelier d’impression à LUTXI Mintegia (INDAR Garapena), à Donazaharre, vient combler ce vide local.",
+    a: "Après le rachat de l’Imprimerie Arizmendi et son transfert à Cambo-les-Bains, le bassin de Garazi-Baigorri s’est retrouvé sans imprimeur de proximité. Nous connaissions déjà leurs presses pour y avoir été sous-traitants en 2022–2023 : ouvrir notre atelier d’impression à la Pépinière LUTXI Mintegia (INDAR Développement), à Saint-Jean-le-Vieux (Donazaharre), vient combler ce vide local.",
   },
   {
     q: "Puis-je déjà commander des impressions avant janvier 2027 ?",
@@ -293,7 +293,7 @@ export const FAQ = [
 ];
 
 export const EQUIPMENT = [
-  { title: "Presse numérique Canon SRA3", spec: "Jusqu’à 320×450 mm · 400 g/m²", text: "Haute précision colorimétrique, recto-verso calé, compatible papiers texturés, recyclés et bannières courtes.", tone: "text-brand-lime" },
+  { title: "Presse numérique Canon", spec: "Jusqu’au SRA3 : 320×450 mm · 400 g/m²", text: "Haute précision colorimétrique, recto-verso calé, compatible papiers texturés, recyclés et bannières courtes.", tone: "text-brand-lime" },
   { title: "Coupe & façonnage", spec: "Massicot, rainage, pliage, agrafage", text: "Finition interne pour cartes, dépliants sans craquelure, menus et brochures piquées à cheval.", tone: "text-brand" },
   { title: "Matériauthèque locale", spec: "PEFC™ · 100 % recyclé", text: "Un stock permanent de papiers responsables soigneusement choisis pour allier tenue, rendu et impact réduit.", tone: "text-brand-olive" },
   { title: "Espace accueil & BAT", spec: "Sur place, sur rendez-vous", text: "Une table en bois, un bon café, les échantillons en main et la possibilité de valider votre première feuille en direct.", tone: "text-brand-rust" },
