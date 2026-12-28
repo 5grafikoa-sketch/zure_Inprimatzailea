@@ -6,7 +6,7 @@ export const CONTACT = {
   phone: "+33 (0)7 64 05 54 55",
   phoneHref: "tel:+33764055455",
   site: "INDAR Développement • INDAR Garapena",
-  street: "LUTXI Mintegia · Lutxiborda bidea 117",
+  street: "Pépinière LUTXI Mintegia · Lutxiborda bidea 117",
   city: "64220 DONAZAHARRE (Baxe Nafarroa · EH)",
   maps: "https://www.google.com/maps/search/?api=1&query=P%C3%A9pini%C3%A8re+LUTXI+117+chemin+de+Lutxiborda+64220+Saint-Jean-le-Vieux",
   facebook: "https://www.facebook.com/5grafikoa/",
