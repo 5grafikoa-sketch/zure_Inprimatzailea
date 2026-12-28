@@ -79,7 +79,7 @@ export default function Impression() {
 
       <section className="container-site mt-14" id="papiers">
         <Arrow name="sageDL" className="mx-auto mb-3" />
-        <SectionTitle title="Nos papiers sélectionnés avec exigence" sub="La matériauthèque · Papiers PEFC™ sélectionnés avec Antalis" />
+        <SectionTitle title="Nos papiers sélectionnés avec exigence" sub="Le Stock · Papiers PEFC™/FSC® ou Recyclés, sélectionnés avec notre fournisseur" />
         <div className="mt-6 grid gap-5 lg:grid-cols-[1.1fr_1fr]">
           <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
             {PAPERS.map((p) => (
