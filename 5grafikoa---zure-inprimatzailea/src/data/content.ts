@@ -78,9 +78,9 @@ export const SERVICES: Service[] = [
       "Un packaging qui raconte une histoire, une signalétique claire et attractive, des supports PLV qui se remarquent… → Étiquettes produits, panneaux, enseignes, bâches, banderoles, T-shirts, autocollants…",
     claim: "Valorisez vos savoir-faire durablement",
     description:
-      "Des habillages authentiques pour producteurs fermiers, artisans et commerçants, en privilégiant les matériaux recyclables et sans PVC.",
+      "Des habillages authentiques pour les producteurs de fromage, vin, bière, miel..., artisans et commerçants, en privilégiant les matériaux recyclables et sans PVC.",
     bullets: [
-      "Étiquettes produits (miel, vin, fromage, cosmétique)",
+      "Étiquettes produits (fromage, vin, bière, miel, cosmétique...)",
       "Panneaux, enseignes, kakémonos & banderoles",
       "Autocollants & marquage textile",
       "Conseil matières avec nos partenaires locaux",
@@ -139,8 +139,8 @@ export const SERVICES: Service[] = [
     bullets: [
       "WordPress éco-conçu (2 jours / 14 h)",
       "Bases de l’éco-graphisme",
-      "Préparation de fichiers print",
-      "Gestion des réseaux sociaux",
+      "Préparation de vos fichiers d'impression",
+      "Gestion de vos réseaux sociaux",
     ],
     tone: "rust",
     arrow: "rustDR",
@@ -156,7 +156,7 @@ export const PILLARS = [
   {
     icon: "eco",
     title: "L’éco-conception au cœur de notre processus",
-    text: "Fichiers optimisés, encrage maîtrisé, papiers recyclés/PEFC™, zéro surstock grâce aux courts tirages et sites web légers hébergés chez Infomaniak.",
+    text: "Fichiers optimisés, encrage maîtrisé, papiers recyclés/PEFC™/FSC®, zéro surstock grâce aux courts tirages et sites web légers hébergés chez Infomaniak.",
   },
   {
     icon: "ancre",
@@ -268,7 +268,7 @@ export const PREPRESS = [
 export const FAQ = [
   {
     q: "Pourquoi ouvrir un atelier d’impression à Donazaharre ?",
-    a: "Après le rachat de l’Imprimerie Arizmendi et son transfert à Cambo-les-Bains, le bassin de Garazi-Baigorri s’est retrouvé sans imprimeur de proximité. Nous connaissions déjà leurs presses pour y avoir été sous-traitants en 2022–2023 : ouvrir notre atelier d’impression à la Pépinière LUTXI Mintegia (INDAR Développement), à Saint-Jean-le-Vieux (Donazaharre), vient combler ce vide local.",
+    a: "Après le rachat de l’Imprimerie Arizmendi et son transfert à Cambo-les-Bains, le bassin de Garazi-Baigorri s’est retrouvé sans imprimeur de proximité. Nous connaissions déjà leurs presses pour y avoir été sous-traitants en 2022–2023 : ouvrir notre atelier d’impression à la Pépinière LUTXI (INDAR Développement), à Saint-Jean-le-Vieux (Donazaharre), vient combler ce vide local.",
   },
   {
     q: "Puis-je déjà commander des impressions avant janvier 2027 ?",
@@ -276,7 +276,7 @@ export const FAQ = [
   },
   {
     q: "Où se situera précisément le nouvel atelier d’impression ?",
-    a: "À la Pépinière LUTXI Mintegia (INDAR Developpement), Lutxiborda bidea 117, 64220 Saint-Jean-le-Vieux (Donazaharre), en Basse-Navarre : une adresse simple d’accès, au cœur d’un écosystème d’entreprises, pour les artisans, commerçants, associations et collectivités de la Basse-Navarre et de tout le département des Pyrénées-Atlantiques.",
+    a: "À la Pépinière LUTXI (INDAR Developpement), Lutxiborda bidea 117, 64220 Saint-Jean-le-Vieux (Donazaharre), en Basse-Navarre : une adresse simple d’accès, au cœur d’un écosystème d’entreprises, pour les artisans, commerçants, associations et collectivités de la Basse-Navarre et de tout le département des Pyrénées-Atlantiques.",
   },
   {
     q: "L’activité de graphisme, de site web et de formation continue-t-elle ?",
@@ -295,7 +295,7 @@ export const FAQ = [
 export const EQUIPMENT = [
   { title: "Presse numérique Canon", spec: "Jusqu’au SRA3 : 320×450 mm · 400 g/m²", text: "Haute précision colorimétrique, recto-verso calé, compatible papiers texturés, recyclés et bannières courtes.", tone: "text-brand-lime" },
   { title: "Coupe & façonnage", spec: "Massicot, rainage, pliage, agrafage", text: "Finition interne pour cartes, dépliants sans craquelure, menus et brochures piquées à cheval.", tone: "text-brand" },
-  { title: "Matériauthèque locale", spec: "PEFC™ · 100 % recyclé", text: "Un stock permanent de papiers responsables soigneusement choisis pour allier tenue, rendu et impact réduit.", tone: "text-brand-olive" },
+  { title: "Stock local", spec: "PEFC™/FSC® · 100 % recyclé", text: "Un stock permanent de papiers responsables soigneusement choisis pour allier tenue, rendu et impact réduit.", tone: "text-brand-olive" },
   { title: "Espace accueil & BAT", spec: "Sur place, sur rendez-vous", text: "Une table en bois, un bon café, les échantillons en main et la possibilité de valider votre première feuille en direct.", tone: "text-brand-rust" },
 ];
 
@@ -303,14 +303,14 @@ export const COMPARE = [
   ["Délais moyens petits formats", "4 à 7 jours ouvrés (avec transport)", "24 à 48 h directement à l’atelier"],
   ["Quantité minimale", "Souvent 100 à 250 ex. pour amortir le port", "Dès 10 exemplaires, zéro surstock"],
   ["Bon à tirer (BAT)", "PDF écran uniquement (BAT papier payant)", "Épreuve papier réelle validable sur place"],
-  ["Choix des papiers", "Sélection catalogue standard", "Matériauthèque tactile (Munken, Cyclus, coton, kraft)"],
+  ["Choix des papiers", "Sélection catalogue standard", "Stock tactile (Munken, Cyclus, coton, kraft)"],
   ["Empreinte transport", "Livraison régionale ou nationale", "100 % circuit court · tout le département (64)"],
-  ["Accompagnement PAO", "Déjà inclus avec Jérôme", "Création + presse + façonnage dans la même pièce"],
+  ["Accompagnement PAO", "Déjà inclus", "Création + presse + façonnage dans la même pièce"],
 ];
 
 export const ROADMAP = [
-  { phase: "Phase 01", status: "En cours", date: "Printemps – Été 2026", title: "Étude, local & choix du matériel", text: "Sélection de la presse numérique basse consommation, du massicot programmable et finalisation de notre espace au sein de LUTXI Mintegia (INDAR Garapena)." },
-  { phase: "Phase 02", status: "À venir", date: "Automne 2026", title: "Aménagement & matériauthèque", text: "Installation de la zone production, du coin café-conseil, constitution du stock permanent de papiers PEFC™ et 100 % recyclés (fournisseur Antalis), calibration colorimétrique et dépôt du dossier de labellisation Imprim’Vert®." },
+  { phase: "Phase 01", status: "En cours", date: "Printemps – Été 2026", title: "Étude, local & choix du matériel", text: "Sélection de la presse numérique basse consommation, du massicot programmable et finalisation de notre espace au sein de la Pépinière LUTXI (INDAR Développement)." },
+  { phase: "Phase 02", status: "À venir", date: "Automne 2026", title: "Aménagement & Stock", text: "Installation de la zone production, du coin café-conseil, constitution du stock permanent de papiers PEFC™/FSC® et 100 % recyclés (fournisseur Antalis), calibration colorimétrique et dépôt du dossier de labellisation Imprim’Vert®." },
   { phase: "Phase 03", status: "À venir", date: "Décembre 2026", title: "Tests papiers & édition du nuancier", text: "Premiers essais presse, fabrication du nuancier papier 5grafikoa 2027 et ouverture des pré-commandes prioritaires à -8 %." },
   { phase: "Phase 04", status: "Lancement", date: "Janvier 2027", title: "Ouverture officielle & portes ouvertes", text: "Lancement de l’atelier d’impression numérique ! Journée portes ouvertes, retrait des nuanciers gratuits et premiers tirages express en 24–48 h." },
 ];
@@ -321,5 +321,5 @@ export const TIMELINE = [
   { image: "y2013", date: "2013 • Donamartiri", title: "Naissance de 5grafikoa", text: "Création de l’atelier indépendant 5grafikoa à Saint-Martin-d’Arberoue (Donamartiri en basque, pays d’Arberoa), avec une conviction forte : proposer une alternative artisanale, locale et responsable à la communication de masse." },
   { image: "eco", date: "2021 → 2026 • Ezterenzubi", title: "L’atelier d’éco-conception", text: "Cinq années à la Maison Idiartenia à Estérençuby (Ezterenzubi), notre atelier jusqu’en 2026. Engagement auprès de WeAct4Earth, création de sites WordPress sobres, double devis systématique et activité de formateur (NDA)." },
   { image: "exp", date: "2022 – 2023 • Garazi", title: "Sous-traitance pour l’Imprimerie Arizmendi", text: "Expérience concrète au plus près des presses de l’Imprimerie Arizmendi à Saint-Jean-Pied-de-Port : CMJN, amalgames, façonnage, bords perdus et contraintes réelles du papier. L’imprimerie est ensuite rachetée et transférée à Cambo-les-Bains, laissant un grand vide dans le bassin de Garazi-Baigorri." },
-  { image: "garazi", date: "Janvier 2027 • Donazaharre", title: "Atelier d’impression à LUTXI Mintegia", text: "D’où l’ouverture de notre atelier d’impression : INDAR Garapena · LUTXI Mintegia, Lutxiborda bidea 117, 64220 Saint-Jean-le-Vieux, Donazaharre en basque, au pays de Cize (Garazi). Presse numérique couleur et façonnage sur place pour un circuit court intégral." },
+  { image: "garazi", date: "Janvier 2027 • Donazaharre", title: "Atelier d’impression à la Pépinière LUTXI", text: "D’où l’ouverture de notre atelier d’impression : INDAR Développement · Pépinière LUTXI, Lutxiborda bidea 117, 64220 Saint-Jean-le-Vieux, Donazaharre en basque, au pays de Cize (Garazi). Presse numérique couleur et façonnage sur place pour un circuit court intégral." },
 ] as const;
