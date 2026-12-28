@@ -9,9 +9,9 @@ export function PressReview() {
       <div className="card grid gap-8 p-5 md:p-6 lg:grid-cols-[1.12fr_1fr]">
         <div>
           <div className="flex items-start gap-3">
-            <span className="mt-3 h-[2px] w-7 bg-brand-yellow" aria-hidden="true" />
+            <span className="mt-3 h-[2px] w-7 bg-brand-red" aria-hidden="true" />
             <div>
-              <p className="font-display font-semibold text-brand-lime">Revue de presse</p>
+              <p className="font-display font-semibold text-brand-red">Revue de presse</p>
               <h2 id="presse" className="text-2xl font-medium">
                 On parle de nous !
               </h2>
