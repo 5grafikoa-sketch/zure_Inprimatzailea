@@ -102,7 +102,7 @@ export default function Home() {
               loading="lazy"
             />
             <figcaption className="mt-2 flex flex-wrap justify-between gap-2 px-1 text-[13px]">
-              <span>Éco-conception & presse numérique : vision d’ambiance</span>
+              <span>Éco-conception & presse numérique</span>
               <span className="font-bold text-brand-rust">Ouverture janv. 2027</span>
             </figcaption>
           </figure>
@@ -151,7 +151,7 @@ export default function Home() {
               Demain / <em lang="eu" className="font-medium text-brand-rust">Bihar</em>
             </h3>
             <p className="mt-4">
-              <strong>Demain (janv. 2027)</strong>, notre presse numérique à LUTXI Mintegia. Depuis le transfert de l’Imprimerie
+              <strong>Demain (janv. 2027)</strong>, notre presse numérique à la Pépinière LUTXI. Depuis le transfert de l’Imprimerie
               Arizmendi à Cambo-les-Bains, le bassin de <strong>Garazi-Baigorri</strong> n’a plus d’imprimeur : vous viendrez toucher les
               papiers, valider votre BAT et repartir avec vos supports en 24–48 h.
             </p>
@@ -239,7 +239,7 @@ export default function Home() {
               "Affiches A4, A3, SRA3 (et A2/A1)",
               "Bulletins municipaux, brochures, catalogues & livrets",
               "Étiquettes & stickers",
-              "Papiers PEFC™, recyclés",
+              "Papiers PEFC™/FSC®, recyclés",
               "Validation BAT papier sur place et sans coût",
             ]}
           />
@@ -341,14 +341,14 @@ export default function Home() {
             </h2>
             <p className="mt-3 text-left">
               Pas de devis mystérieux, pas de jargon technique. Chez 5grafikoa, vous comparez librement l’option Classique et
-              l’alternative Éco-responsable (papiers recyclés ou PEFC™, encres vertes) pour choisir en toute connaissance de cause votre
+              l’alternative Éco-responsable (papiers recyclés ou PEFC™/FSC®, encres vertes) pour choisir en toute connaissance de cause votre
               budget et votre impact.
             </p>
             <ol className="mt-4 space-y-2 text-left text-[15px]">
               {[
                 "Estimez instantanément les deux options",
-                "Joignez votre fichier (PDF, AI, JPG…) si vous l’avez déjà",
-                "Recevez votre double devis officiel vérifié sous 48 h",
+                "Joignez votre fichier (PDF, AI, EPS, JPG…) si vous l’avez déjà",
+                "Recevez votre double devis officiel vérifié sous 24/48 h",
               ].map((step, i) => (
                 <li key={step} className="flex items-center gap-3">
                   <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-brand-pale font-display text-[13px] font-bold text-brand">
