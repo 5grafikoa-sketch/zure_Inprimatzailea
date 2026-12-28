@@ -10,7 +10,7 @@ const FILTERS = [{ id: "tous", label: "Tous les supports" }, ...Object.entries(c
 const TONES: Tone[] = ["brand", "yellow", "olive", "teal", "blue", "rust"];
 
 const INFOS = [
-  { label: "Papiers", title: "Certifiés PEFC™ & 100 % recyclés", text: "Fibres issues de forêts gérées durablement (PEFC™) ou de gisements recyclés, sélectionnées avec notre fournisseur papetier Antalis.", color: "text-brand-yellow" },
+  { label: "Papiers", title: "Certifiés PEFC™/FSC® & 100 % recyclés", text: "Fibres issues de forêts gérées durablement (PEFC™/FSC®) ou de gisements recyclés, sélectionnées avec notre fournisseur papetier Antalis.", color: "text-brand-yellow" },
   { label: "Label environnemental", title: "Demande de labellisation Imprim’Vert® en cours", text: "Nous déposons notre dossier Imprim’Vert® pour l’atelier de Donazaharre : gestion des déchets dangereux, stockage des encres, sensibilisation des clients. En attendant, nous travaillons déjà avec des partenaires locaux labellisés.", color: "text-brand-green" },
   { label: "Encres & circuit court", title: "Encres végétales, zéro surstock", text: "Encres à base d’huiles végétales, tirages à la demande dès 10 exemplaires et production à Donazaharre pour limiter les transports.", color: "text-brand-olive" },
   { label: "Zone d’intervention", title: "Tout le département des Pyrénées-Atlantiques", text: "Retrait à l’atelier de Saint-Jean-le-Vieux (Donazaharre) ou livraison sur Bayonne, Saint-Jean-Pied-de-Port, Saint-Palais, Hasparren, Mauléon, Pau et le Béarn, jusqu’au sud des Landes. Au-delà, expédition suivie.", color: "text-brand-rust" },
@@ -131,7 +131,7 @@ export default function Impression() {
               ))}
             </ul>
             <a href="#/cap-2027?section=inscription" className={btn("pale", "mt-5")}>
-              → Réserver le nuancier physique gratuit
+              → Réserver Votre Nuancier Gratuit
             </a>
           </article>
         </div>
@@ -177,7 +177,7 @@ function ProductSheet({ product: p, tone, open, onToggle }: { product: Product; 
           <li className="flex items-center gap-1.5">
             <ClockIcon /> Janv. 2027 : <strong>{p.leadTime2027}</strong>
           </li>
-          <li>🌱 {p.papersEco.length} papiers éco-responsables au choix</li>
+          <li>🌱 {p.papersEco.length} Papiers éco-responsables au choix</li>
         </ul>
         <button type="button" onClick={onToggle} aria-expanded={open} className="mt-3 flex items-center justify-center gap-1 text-[14px] font-medium text-brand-olive">
           {open ? "Masquer les formats & papiers" : "Voir formats, papiers & finitions"}
