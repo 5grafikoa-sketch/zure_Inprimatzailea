@@ -47,7 +47,7 @@ export default function Devis({ params }: { params: URLSearchParams }) {
             <div className="card mx-auto max-w-3xl p-5 md:p-7">
               <h2 className="text-2xl font-medium">Parlons-en de vive voix, autour d’un café ou d’un thé</h2>
               <p className="mb-5 mt-1">
-      Échange de 15 à 30 minutes gratuit et sans engagement, à l’Atelier (LUTXI Mintegia · Donazaharre, Saint-Jean-le-Vieux),
+      Échange de 15 à 30 minutes gratuit et sans engagement, à l’Atelier (Pépinière LUTXI Mintegia · Saint-Jean-le-Vieux/Donazaharre),
               par téléphone ou en visio.
               </p>
               <AppointmentForm />
@@ -281,7 +281,7 @@ function PrintQuote({ params }: { params: URLSearchParams }) {
               <span className="label">Délai souhaité</span>
               <select className="field" value={turnaround} onChange={(e) => setTurnaround(e.target.value as Turnaround)}>
                 <option value="standard">Standard ({product.availableNow ? product.leadTimeNow : product.leadTime2027})</option>
-                <option value="express">Express prioritaire 24–48 h (+22 %)</option>
+                <option value="express">Express prioritaire 24/48 h (+22 %)</option>
                 <option value="precommande-2027">Pré-réservation Janv. 2027 (-8 % lancement)</option>
               </select>
             </label>
@@ -414,7 +414,7 @@ function PrintQuote({ params }: { params: URLSearchParams }) {
           </button>
         )}
         <p className="mt-3 text-[12px] text-title/70">
-          Estimation indicative sans paiement en ligne ni engagement. Le devis définitif vous sera confirmé sous 24-48 h.
+          Estimation indicative sans paiement en ligne ni engagement. Le devis définitif vous sera confirmé sous 24/48 h.
         </p>
       </aside>
     </form>
