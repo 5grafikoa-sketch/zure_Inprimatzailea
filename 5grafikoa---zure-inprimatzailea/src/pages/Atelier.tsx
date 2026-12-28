@@ -101,7 +101,7 @@ export default function Atelier() {
           <div>
             <img src={photos.eko} alt="Eko, la mascotte éco-responsable de l’atelier" className="mx-auto w-[210px]" loading="lazy" />
             <div className="card mt-2 p-5 text-center">
-              <h3 className="text-xl font-medium text-brand">Atelier d’impression à LUTXI Mintegia</h3>
+              <h3 className="text-xl font-medium text-brand">Atelier d’impression à la Pépinière LUTXI</h3>
               <address className="mt-2 not-italic">
                 {CONTACT.site}
                 <br />
